@@ -1,5 +1,7 @@
 # UseCase Model
 [[images/UML/UseCaseModel.png]]
+# Class Diagram
+[[images/UML/ClassDiagram.png]]
 # UseCase Specification
 ## UC1
 ## UC2
