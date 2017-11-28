@@ -23,9 +23,9 @@
 [[images/WireFrames/PridatStartup.png]]
 ## Detail Startupu
 ### Uzivatel
-[[images/WireFrames/DetailStartupu_uzivatel.png]]
+[[images/WireFrames/DetailStartupu_Uzivatel.png]]
 ### Spravce
-[[images/WireFrames/DetailStartupu_spravce.png]]
+[[images/WireFrames/DetailStartupu_Spravce.png]]
 ## Komentare
 ### Uzivatel
 [[images/WireFrames/Komentare_Uzivatel.png]]
