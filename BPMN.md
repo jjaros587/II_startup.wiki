@@ -1,5 +1,5 @@
 # BPMN - uživatel
-[[images/BPMN_uzivatel.png]]
+[[images/BPMN/BPMN_uzivatel.png]]
 
 # BPMN - správce
-[[images/BPMN_spravce.png]]
+[[images/BPMN/BPMN_spravce.png]]
