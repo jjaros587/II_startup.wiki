@@ -1,5 +1,5 @@
-# BPMN - uživatel
+# Uzivatel
 [[images/BPMN/BPMN_uzivatel.png]]
 
-# BPMN - správce
+# Spravce
 [[images/BPMN/BPMN_spravce.png]]
