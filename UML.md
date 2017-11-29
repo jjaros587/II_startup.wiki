@@ -3,16 +3,16 @@
 # Class Diagram
 [[images/UML/ClassDiagram.png]]
 # UseCase Specification
-## UC1
-## UC2
-## UC3
-## UC4
-## UC5
-## UC6
-## UC7
-## UC8
-## UC9
-## UC10
-## UC11
-## UC12
-## UC13
+## UC1 - Registrace
+## UC2 - Přihlášení
+## UC3 - Zobrazit seznam startupů
+## UC4 - Vyhledat startup
+## UC5 - Zobrazit detail startupu
+## UC6 - Přidat startup
+## UC7 - Upravit startup, odebrat startup
+## UC8 - Komentovat startup
+## UC9 - Hodnotit startup
+## UC10 - Zobrazit seznam uživatelů
+## UC11 - Managovat uživatele
+## UC12 - Zobrazit komentáře
+## UC13 - Smazat komentář
