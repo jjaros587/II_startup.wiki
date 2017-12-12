@@ -1,4 +1,4 @@
-# Mapa Starupu
+# Roles
 ## Správce aplikace
 1. Registrace a přihlášení
 1. Přidávání, odebrání a editace Startupu
