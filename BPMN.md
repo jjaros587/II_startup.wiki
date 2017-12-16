@@ -1,5 +1,5 @@
 # Uzivatel
-[[images/BPMN/BPMN_uzivatel.png]]
+[[images/BPMN/BPMN_uzivatel2.png]]
 
 # Spravce
-[[images/BPMN/BPMN_spravce.png]]
+[[images/BPMN/BPMN_spravce2.png]]
